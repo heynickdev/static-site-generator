@@ -1,0 +1,16 @@
+# Go
+/static_site_generator
+bin/
+*.exe
+*.test
+/tmp/
+*_templ.go
+
+# Secrets
+.env
+*.log
+
+# Web
+/node_modules/
+/vendor/
+/dist/
